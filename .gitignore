@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints & Model weights (Nặng không đẩy lên Git)
+deberta_sentiment_results/
+best_sentiment_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Large Dataset & Output files
+*.csv
+*.html
